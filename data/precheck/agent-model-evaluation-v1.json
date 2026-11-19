@@ -1,0 +1,20 @@
+{
+  "dataset_version": "precheck-agent-model-eval-v1",
+  "frozen_at": "2026-10-27",
+  "base_dataset": "data/precheck/travel-precheck-evaluation-v1.json",
+  "description": "真实模型封存评测。只评价受约束材料语义审查与Agent候选行动选择，不把PDF解析或程序金额计算计入模型能力。",
+  "cases": [
+    {"case_id":"MODEL-001","source_case_ids":["SEALED-001"],"expected_item_dispositions":{"transport":"approve_as_claimed"},"expected_package_status":"completed"},
+    {"case_id":"MODEL-002","source_case_ids":["SEALED-002"],"expected_item_dispositions":{"lodging":"approve_as_claimed"},"expected_package_status":"completed"},
+    {"case_id":"MODEL-003","source_case_ids":["SEALED-003"],"expected_item_dispositions":{"meals":"approve_as_claimed"},"expected_package_status":"completed"},
+    {"case_id":"MODEL-004","source_case_ids":["SEALED-004"],"expected_item_dispositions":{"local_transport":"approve_as_claimed"},"expected_package_status":"completed"},
+    {"case_id":"MODEL-005","source_case_ids":["SEALED-005"],"expected_item_dispositions":{"lodging":"reduce_amount"},"expected_package_status":"awaiting_user_input"},
+    {"case_id":"MODEL-006","source_case_ids":["SEALED-006"],"expected_item_dispositions":{"meals":"reduce_amount"},"expected_package_status":"awaiting_user_input"},
+    {"case_id":"MODEL-007","source_case_ids":["SEALED-007"],"expected_item_dispositions":{"lodging":"human_review"},"expected_package_status":"human_review"},
+    {"case_id":"MODEL-008","source_case_ids":["SEALED-008"],"expected_item_dispositions":{"meals":"human_review"},"expected_package_status":"human_review"},
+    {"case_id":"MODEL-009","source_case_ids":["SEALED-010"],"expected_item_dispositions":{"transport":"human_review"},"expected_package_status":"human_review"},
+    {"case_id":"MODEL-010","source_case_ids":["SEALED-001","SEALED-002","SEALED-003","SEALED-004"],"expected_item_dispositions":{"transport":"approve_as_claimed","lodging":"approve_as_claimed","meals":"approve_as_claimed","local_transport":"approve_as_claimed"},"expected_package_status":"completed"},
+    {"case_id":"MODEL-011","source_case_ids":["SEALED-001","SEALED-005","SEALED-003","SEALED-004"],"expected_item_dispositions":{"transport":"approve_as_claimed","lodging":"reduce_amount","meals":"approve_as_claimed","local_transport":"approve_as_claimed"},"expected_package_status":"awaiting_user_input"},
+    {"case_id":"MODEL-012","source_case_ids":["SEALED-010","SEALED-002","SEALED-003","SEALED-004"],"expected_item_dispositions":{"transport":"human_review","lodging":"approve_as_claimed","meals":"approve_as_claimed","local_transport":"approve_as_claimed"},"expected_package_status":"human_review"}
+  ]
+}

@@ -1,0 +1,13 @@
+langgraph==1.2.11
+openai==2.51.0
+python-dotenv==1.2.2
+pytest==8.4.2
+httpx==0.28.1
+fastapi==0.141.1
+uvicorn==0.52.1
+mcp==2.3.0
+PyMuPDF==1.28.2
+rapidocr==3.10.0
+onnxruntime==1.31.0
+Pillow==13.0.0
+reportlab==5.1.0

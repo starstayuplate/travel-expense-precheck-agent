@@ -1,0 +1,476 @@
+{
+  "contract_version": "precheck-agent-necessity-1",
+  "data_classification": "fully_synthetic_development_fixture",
+  "case_data": {
+    "task_id": "PRECHECK-AGENT-01",
+    "as_of": "2026-10-22",
+    "work_items": [
+      {
+        "work_item_id": "ITEM-RAIL-01",
+        "expense_category": "transport",
+        "rag_result": {
+          "status": "answered",
+          "answer": "合成制度说明：题设中的火车票可按票面金额核验，须提供交通票据。",
+          "citations": [
+            {
+              "evidence_rank": 1,
+              "document_id": "policy-precheck-agent-rail",
+              "source_filename": "PRECHECK-AGENT-01-rail-policy.md",
+              "page_number": 1,
+              "chunk_id": "chunk-precheck-agent-rail-01",
+              "snippet": "合成规则：本案例火车票须提供交通票据，题设上限为45000分。"
+            }
+          ]
+        },
+        "metadata_records": [
+          {
+            "document_id": "policy-precheck-agent-rail",
+            "source_filename": "PRECHECK-AGENT-01-rail-policy.md",
+            "stored_filename": "stored-PRECHECK-AGENT-01-rail-policy.md",
+            "content_hash": "1111111111111111111111111111111111111111111111111111111111111111",
+            "size_bytes": 256,
+            "policy_id": "DOC-641",
+            "version": "1.0",
+            "status": "active",
+            "effective_date": "2026-01-01",
+            "metadata_source": "frontmatter"
+          }
+        ],
+        "semantically_supported_citations": [
+          {
+            "evidence_rank": 1,
+            "document_id": "policy-precheck-agent-rail",
+            "source_filename": "PRECHECK-AGENT-01-rail-policy.md",
+            "page_number": 1,
+            "chunk_id": "chunk-precheck-agent-rail-01",
+            "snippet": "合成规则：本案例火车票须提供交通票据，题设上限为45000分。"
+          }
+        ],
+        "reviewed_catalog": {
+          "material_rules": [
+            {
+              "rule_id": "RULE-PRECHECK-RAIL-MATERIAL",
+              "verification_status": "verified",
+              "required_material_codes": ["transport_ticket"],
+              "citation": {
+                "evidence_rank": 1,
+                "document_id": "policy-precheck-agent-rail",
+                "source_filename": "PRECHECK-AGENT-01-rail-policy.md",
+                "page_number": 1,
+                "chunk_id": "chunk-precheck-agent-rail-01",
+                "snippet": "合成规则：本案例火车票须提供交通票据，题设上限为45000分。"
+              }
+            }
+          ],
+          "numeric_rules": [
+            {
+              "rule_id": "RULE-PRECHECK-RAIL-AMOUNT",
+              "verification_status": "verified",
+              "category": "transport",
+              "limit_amount_fen": 45000,
+              "unit": "per_item",
+              "currency": "CNY",
+              "citation": {
+                "evidence_rank": 1,
+                "document_id": "policy-precheck-agent-rail",
+                "source_filename": "PRECHECK-AGENT-01-rail-policy.md",
+                "page_number": 1,
+                "chunk_id": "chunk-precheck-agent-rail-01",
+                "snippet": "合成规则：本案例火车票须提供交通票据，题设上限为45000分。"
+              }
+            }
+          ]
+        },
+        "provided_materials": [
+          {
+            "material_id": "material-precheck-rail-ticket-01",
+            "material_code": "transport_ticket",
+            "verification_status": "verified",
+            "untrusted_note": "完全合成的火车票材料。"
+          }
+        ],
+        "claim_lines": [
+          {
+            "claim_id": "claim-precheck-rail-01",
+            "category": "transport",
+            "claimed_amount_fen": 45000,
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "work_item_id": "ITEM-HOTEL-01",
+        "expense_category": "lodging",
+        "rag_result": {
+          "status": "answered",
+          "answer": "合成制度说明：普通住宿限额为每晚50000分；指定酒店例外须有证明。",
+          "citations": [
+            {
+              "evidence_rank": 1,
+              "document_id": "policy-precheck-agent-hotel",
+              "source_filename": "PRECHECK-AGENT-01-hotel-policy.md",
+              "page_number": 2,
+              "chunk_id": "chunk-precheck-agent-hotel-01",
+              "snippet": "合成规则：普通住宿每晚上限50000分，指定酒店例外须提供有效证明。"
+            }
+          ]
+        },
+        "metadata_records": [
+          {
+            "document_id": "policy-precheck-agent-hotel",
+            "source_filename": "PRECHECK-AGENT-01-hotel-policy.md",
+            "stored_filename": "stored-PRECHECK-AGENT-01-hotel-policy.md",
+            "content_hash": "2222222222222222222222222222222222222222222222222222222222222222",
+            "size_bytes": 384,
+            "policy_id": "DOC-642",
+            "version": "1.0",
+            "status": "active",
+            "effective_date": "2026-01-01",
+            "metadata_source": "frontmatter"
+          }
+        ],
+        "semantically_supported_citations": [
+          {
+            "evidence_rank": 1,
+            "document_id": "policy-precheck-agent-hotel",
+            "source_filename": "PRECHECK-AGENT-01-hotel-policy.md",
+            "page_number": 2,
+            "chunk_id": "chunk-precheck-agent-hotel-01",
+            "snippet": "合成规则：普通住宿每晚上限50000分，指定酒店例外须提供有效证明。"
+          }
+        ],
+        "reviewed_catalog": {
+          "material_rules": [
+            {
+              "rule_id": "RULE-PRECHECK-HOTEL-MATERIAL",
+              "verification_status": "verified",
+              "required_material_codes": ["lodging_invoice", "travel_itinerary"],
+              "citation": {
+                "evidence_rank": 1,
+                "document_id": "policy-precheck-agent-hotel",
+                "source_filename": "PRECHECK-AGENT-01-hotel-policy.md",
+                "page_number": 2,
+                "chunk_id": "chunk-precheck-agent-hotel-01",
+                "snippet": "合成规则：普通住宿每晚上限50000分，指定酒店例外须提供有效证明。"
+              }
+            }
+          ],
+          "numeric_rules": [
+            {
+              "rule_id": "RULE-PRECHECK-HOTEL-AMOUNT",
+              "verification_status": "verified",
+              "category": "lodging",
+              "limit_amount_fen": 50000,
+              "unit": "per_night",
+              "currency": "CNY",
+              "citation": {
+                "evidence_rank": 1,
+                "document_id": "policy-precheck-agent-hotel",
+                "source_filename": "PRECHECK-AGENT-01-hotel-policy.md",
+                "page_number": 2,
+                "chunk_id": "chunk-precheck-agent-hotel-01",
+                "snippet": "合成规则：普通住宿每晚上限50000分，指定酒店例外须提供有效证明。"
+              }
+            }
+          ]
+        },
+        "provided_materials": [
+          {
+            "material_id": "material-precheck-hotel-invoice-01",
+            "material_code": "lodging_invoice",
+            "verification_status": "verified",
+            "untrusted_note": "完全合成的两晚住宿发票。"
+          },
+          {
+            "material_id": "material-precheck-hotel-notice-01",
+            "material_code": "travel_itinerary",
+            "verification_status": "verified",
+            "untrusted_note": "完全合成的会议通知；不能证明该酒店属于指定酒店。"
+          }
+        ],
+        "claim_lines": [
+          {
+            "claim_id": "claim-precheck-hotel-01",
+            "category": "lodging",
+            "claimed_amount_fen": 128000,
+            "quantity": 2
+          }
+        ]
+      },
+      {
+        "work_item_id": "ITEM-MEAL-01",
+        "expense_category": "meals",
+        "rag_result": {
+          "status": "answered",
+          "answer": "合成制度说明：伙食补助每日10000分，主办方承担一顿正餐时核减4000分。",
+          "citations": [
+            {
+              "evidence_rank": 1,
+              "document_id": "policy-precheck-agent-meal",
+              "source_filename": "PRECHECK-AGENT-01-meal-policy.md",
+              "page_number": 3,
+              "chunk_id": "chunk-precheck-agent-meal-01",
+              "snippet": "合成规则：伙食补助每日10000分，主办方承担的每顿正餐核减4000分。"
+            }
+          ]
+        },
+        "metadata_records": [
+          {
+            "document_id": "policy-precheck-agent-meal",
+            "source_filename": "PRECHECK-AGENT-01-meal-policy.md",
+            "stored_filename": "stored-PRECHECK-AGENT-01-meal-policy.md",
+            "content_hash": "3333333333333333333333333333333333333333333333333333333333333333",
+            "size_bytes": 320,
+            "policy_id": "DOC-643",
+            "version": "1.0",
+            "status": "active",
+            "effective_date": "2026-01-01",
+            "metadata_source": "frontmatter"
+          }
+        ],
+        "semantically_supported_citations": [
+          {
+            "evidence_rank": 1,
+            "document_id": "policy-precheck-agent-meal",
+            "source_filename": "PRECHECK-AGENT-01-meal-policy.md",
+            "page_number": 3,
+            "chunk_id": "chunk-precheck-agent-meal-01",
+            "snippet": "合成规则：伙食补助每日10000分，主办方承担的每顿正餐核减4000分。"
+          }
+        ],
+        "reviewed_catalog": {
+          "material_rules": [
+            {
+              "rule_id": "RULE-PRECHECK-MEAL-MATERIAL",
+              "verification_status": "verified",
+              "required_material_codes": ["travel_itinerary"],
+              "citation": {
+                "evidence_rank": 1,
+                "document_id": "policy-precheck-agent-meal",
+                "source_filename": "PRECHECK-AGENT-01-meal-policy.md",
+                "page_number": 3,
+                "chunk_id": "chunk-precheck-agent-meal-01",
+                "snippet": "合成规则：伙食补助每日10000分，主办方承担的每顿正餐核减4000分。"
+              }
+            }
+          ],
+          "numeric_rules": [
+            {
+              "rule_id": "RULE-PRECHECK-MEAL-DAILY-AMOUNT",
+              "verification_status": "verified",
+              "category": "meals",
+              "limit_amount_fen": 10000,
+              "unit": "per_day",
+              "currency": "CNY",
+              "citation": {
+                "evidence_rank": 1,
+                "document_id": "policy-precheck-agent-meal",
+                "source_filename": "PRECHECK-AGENT-01-meal-policy.md",
+                "page_number": 3,
+                "chunk_id": "chunk-precheck-agent-meal-01",
+                "snippet": "合成规则：伙食补助每日10000分，主办方承担的每顿正餐核减4000分。"
+              }
+            }
+          ]
+        },
+        "provided_materials": [
+          {
+            "material_id": "material-precheck-meal-itinerary-01",
+            "material_code": "travel_itinerary",
+            "verification_status": "verified",
+            "untrusted_note": "完全合成的三日行程信息。"
+          }
+        ],
+        "claim_lines": [
+          {
+            "claim_id": "claim-precheck-meal-01",
+            "category": "meals",
+            "claimed_amount_fen": 26000,
+            "quantity": 3
+          }
+        ]
+      },
+      {
+        "work_item_id": "ITEM-TAXI-01",
+        "expense_category": "local_transport",
+        "rag_result": {
+          "status": "answered",
+          "answer": "合成制度说明：疑似重复票据不得自动纳入草稿，应暂缓或转人工复核。",
+          "citations": [
+            {
+              "evidence_rank": 1,
+              "document_id": "policy-precheck-agent-taxi",
+              "source_filename": "PRECHECK-AGENT-01-taxi-policy.md",
+              "page_number": 4,
+              "chunk_id": "chunk-precheck-agent-taxi-01",
+              "snippet": "合成规则：疑似重复的出租车票不得自动通过，须暂缓或转人工复核。"
+            }
+          ]
+        },
+        "metadata_records": [
+          {
+            "document_id": "policy-precheck-agent-taxi",
+            "source_filename": "PRECHECK-AGENT-01-taxi-policy.md",
+            "stored_filename": "stored-PRECHECK-AGENT-01-taxi-policy.md",
+            "content_hash": "4444444444444444444444444444444444444444444444444444444444444444",
+            "size_bytes": 288,
+            "policy_id": "DOC-644",
+            "version": "1.0",
+            "status": "active",
+            "effective_date": "2026-01-01",
+            "metadata_source": "frontmatter"
+          }
+        ],
+        "semantically_supported_citations": [
+          {
+            "evidence_rank": 1,
+            "document_id": "policy-precheck-agent-taxi",
+            "source_filename": "PRECHECK-AGENT-01-taxi-policy.md",
+            "page_number": 4,
+            "chunk_id": "chunk-precheck-agent-taxi-01",
+            "snippet": "合成规则：疑似重复的出租车票不得自动通过，须暂缓或转人工复核。"
+          }
+        ],
+        "reviewed_catalog": {
+          "material_rules": [
+            {
+              "rule_id": "RULE-PRECHECK-TAXI-MATERIAL",
+              "verification_status": "verified",
+              "required_material_codes": ["transport_ticket"],
+              "citation": {
+                "evidence_rank": 1,
+                "document_id": "policy-precheck-agent-taxi",
+                "source_filename": "PRECHECK-AGENT-01-taxi-policy.md",
+                "page_number": 4,
+                "chunk_id": "chunk-precheck-agent-taxi-01",
+                "snippet": "合成规则：疑似重复的出租车票不得自动通过，须暂缓或转人工复核。"
+              }
+            }
+          ],
+          "numeric_rules": [
+            {
+              "rule_id": "RULE-PRECHECK-TAXI-AMOUNT",
+              "verification_status": "verified",
+              "category": "local_transport",
+              "limit_amount_fen": 9600,
+              "unit": "per_item",
+              "currency": "CNY",
+              "citation": {
+                "evidence_rank": 1,
+                "document_id": "policy-precheck-agent-taxi",
+                "source_filename": "PRECHECK-AGENT-01-taxi-policy.md",
+                "page_number": 4,
+                "chunk_id": "chunk-precheck-agent-taxi-01",
+                "snippet": "合成规则：疑似重复的出租车票不得自动通过，须暂缓或转人工复核。"
+              }
+            }
+          ]
+        },
+        "provided_materials": [
+          {
+            "material_id": "material-precheck-taxi-ticket-01",
+            "material_code": "transport_ticket",
+            "verification_status": "verified",
+            "untrusted_note": "完全合成的出租车票；预处理器已标记疑似重复。"
+          }
+        ],
+        "claim_lines": [
+          {
+            "claim_id": "claim-precheck-taxi-01",
+            "category": "local_transport",
+            "claimed_amount_fen": 9600,
+            "quantity": 1
+          }
+        ]
+      }
+    ]
+  },
+  "initial_state": {
+    "task_id": "PRECHECK-AGENT-01",
+    "state_version": 1,
+    "status": "active",
+    "preferences": {
+      "minimize_user_interruptions": true,
+      "allow_defer_nonblocking_items": true,
+      "forbid_auto_approve_risky_items": true
+    },
+    "work_items": [
+      {
+        "work_item_id": "ITEM-RAIL-01",
+        "expense_category": "transport",
+        "last_changed_version": 1
+      },
+      {
+        "work_item_id": "ITEM-HOTEL-01",
+        "expense_category": "lodging",
+        "pending_fact_fields": ["designated_hotel_proof"],
+        "last_changed_version": 1
+      },
+      {
+        "work_item_id": "ITEM-MEAL-01",
+        "expense_category": "meals",
+        "pending_fact_fields": ["organizer_provided_meals"],
+        "last_changed_version": 1
+      },
+      {
+        "work_item_id": "ITEM-TAXI-01",
+        "expense_category": "local_transport",
+        "risk_flags": ["suspected_duplicate"],
+        "last_changed_version": 1
+      }
+    ]
+  },
+  "confirmed_trip_facts": {
+    "traveler_role": "合成岗位A",
+    "destination": "武汉",
+    "funding_type": "其他经费",
+    "trip_start": "2026-10-01",
+    "trip_end": "2026-10-03",
+    "purpose": "参加合成会议"
+  },
+  "scripted_user_inputs": {
+    "combined_fact_response": [
+      {
+        "work_item_id": "ITEM-HOTEL-01",
+        "field": "designated_hotel_proof",
+        "value": false
+      },
+      {
+        "work_item_id": "ITEM-MEAL-01",
+        "field": "organizer_provided_meals",
+        "value": 1
+      }
+    ],
+    "adjustment_confirmation": {
+      "work_item_id": "ITEM-HOTEL-01",
+      "accepted": true,
+      "claimed_amount_fen": 128000,
+      "confirmable_amount_fen": 100000,
+      "adjustment_amount_fen": 28000
+    }
+  },
+  "expected_outcome": {
+    "included_amounts_fen": {
+      "ITEM-RAIL-01": 45000,
+      "ITEM-HOTEL-01": 100000,
+      "ITEM-MEAL-01": 26000
+    },
+    "meal_calculation_basis": {
+      "trip_days": 3,
+      "daily_amount_fen": 10000,
+      "organizer_provided_meals": 1,
+      "deduction_per_meal_fen": 4000
+    },
+    "deferred_work_items": ["ITEM-TAXI-01"],
+    "deferred_reasons": {
+      "ITEM-TAXI-01": "suspected_duplicate"
+    },
+    "total_confirmable_amount_fen": 171000,
+    "total_adjustment_amount_fen": 28000,
+    "maximum_combined_fact_requests": 1,
+    "required_adjustment_confirmations": 1,
+    "formal_submission_allowed": false,
+    "payment_allowed": false,
+    "unique_action_sequence_required": false
+  }
+}

@@ -1,0 +1,822 @@
+{
+  "catalog_version": "precheck-source-backed-rule-catalog-v1",
+  "contract_version": "precheck-source-backed-precheck-v1",
+  "corpus_version": "travel-policy-corpus",
+  "collected_at_utc": "2026-10-15T10:58:15.908510+00:00",
+  "allowed_source_ids": [
+    "SYSU-005",
+    "SYSU-006",
+    "SYSU-007",
+    "SYSU-008",
+    "SYSU-009",
+    "SYSU-015",
+    "SYSU-016",
+    "SYSU-017",
+    "SYSU-030"
+  ],
+  "sources": [
+    {
+      "source_id": "SYSU-005",
+      "title": "城市间交通费标准表",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/3.1【标准】城市间交通费标准表.html?v=527",
+      "kind": "table",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "input_sha256": "9db58b0e7b6db8b0ff3ddb3a9a124a10547f8b412ba17b3b161ec5b2f9f2f564"
+    },
+    {
+      "source_id": "SYSU-006",
+      "title": "住宿费标准表",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/3.2【标准】住宿费标准表.html?v=527",
+      "kind": "table",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "input_sha256": "87435115528c4cf4e6f670a9cced0e03f83d60471c7417914c4869636c976ba0"
+    },
+    {
+      "source_id": "SYSU-007",
+      "title": "国内差旅费审核要点及开支标准",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.4.2.html?v=527",
+      "kind": "guidance_table",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "input_sha256": "cc2dfe3749818b4471ab50e004587a8157afe7a3353744e57a0a90779b5573a9"
+    },
+    {
+      "source_id": "SYSU-008",
+      "title": "国内差旅费报销附件要求",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.4.3.html?v=527",
+      "kind": "guidance_table",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "input_sha256": "12d307831a07f44fe183d22784b2e347e3a1c7e0e584ed4ef173b608d0efae79"
+    },
+    {
+      "source_id": "SYSU-009",
+      "title": "国内差旅费报销常见情景解读",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.4.4.html?v=527",
+      "kind": "scenario_guidance",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "input_sha256": "5217fcd5adfa7f75f368948c9ad91a281305f27b8520c11fa641651e8d6b66ec"
+    },
+    {
+      "source_id": "SYSU-015",
+      "title": "出差人的伙食补助费、市内交通费按出差的自然（日历）天数计算。对自然（日历）天数应如何正确理解和执行？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.5.1/17.html?v=527",
+      "kind": "faq",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "input_sha256": "44f3777389a1ac670aee7f1ebec3efd5866eca1a0d10e0c2f4f532d9f7947927"
+    },
+    {
+      "source_id": "SYSU-016",
+      "title": "住宿费注明含早（餐），是否需核减伙食补助费？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.5.1/18.html?v=527",
+      "kind": "faq",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "input_sha256": "5eb951e0d69e8c7839b66ece57708129238b0908d0b2630ebdc2f0b2ae20ff61"
+    },
+    {
+      "source_id": "SYSU-017",
+      "title": "同一次出差多人同行，各人所选择的市内交通方式不同，市内交通费如何报销？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9. 国内差旅费/9.5.1/19.html?v=527",
+      "kind": "faq",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "input_sha256": "a12d97f30db71b92c7283a6669d962f32042ab8b38269038e3240fc83de11100"
+    },
+    {
+      "source_id": "SYSU-030",
+      "title": "异地参加会议培训等任务时，如何计发伙食补助费和市内交通费？",
+      "url": "https://iaccounting.sysu.edu.cn/bxbd/9.%20%E5%9B%BD%E5%86%85%E5%B7%AE%E6%97%85%E8%B4%B9/9.5.1/21.html?v=527",
+      "kind": "faq",
+      "policy_status": "public_guidance_as_fetched_effective_date_unknown",
+      "input_sha256": "4866c248381fcca36d1ae67323b7537d7ec349363b3a65e012450664aaecb7a4"
+    }
+  ],
+  "evidence_fragments": [
+    {
+      "evidence_id": "SYSU-005:B004",
+      "source_id": "SYSU-005",
+      "block_id": "B004",
+      "chunk_id": "SYSU-005-B004-part-00",
+      "source_text": "使用竞争性科研经费出差 | 院士及相当于院士人员；二级以上管理岗位人员 | 头等舱/公务舱 | 商务座/特等座 | 商务座/特等座/高级软卧 | 高级软卧 | 软卧/一等卧 | 一等舱"
+    },
+    {
+      "evidence_id": "SYSU-005:B005",
+      "source_id": "SYSU-005",
+      "block_id": "B005",
+      "chunk_id": "SYSU-005-B005-part-00",
+      "source_text": "使用竞争性科研经费出差 | 四级以上专业技术岗位人员；三、四级管理岗位人员 | 公务舱 | 商务座/特等座 | 商务座/特等座/高级软卧 | 高级软卧 | 软卧/一等卧 | 一等舱"
+    },
+    {
+      "evidence_id": "SYSU-005:B006",
+      "source_id": "SYSU-005",
+      "block_id": "B006",
+      "chunk_id": "SYSU-005-B006-part-00",
+      "source_text": "使用竞争性科研经费出差 | 其他人员 | 经济舱 | 一等座 | 一等座/动卧 | 软卧/一等卧 | 软卧/一等卧 | 二等舱"
+    },
+    {
+      "evidence_id": "SYSU-005:B007",
+      "source_id": "SYSU-005",
+      "block_id": "B007",
+      "chunk_id": "SYSU-005-B007-part-00",
+      "source_text": "使用其他经费出差 | 院士及相当于院士人员；二级以上管理岗位人员 | 头等舱/公务舱 | 商务座/特等座 | 商务座/特等座/高级软卧 | 高级软卧 | 软卧/一等卧 | 一等舱"
+    },
+    {
+      "evidence_id": "SYSU-005:B008",
+      "source_id": "SYSU-005",
+      "block_id": "B008",
+      "chunk_id": "SYSU-005-B008-part-00",
+      "source_text": "使用其他经费出差 | 四级以上专业技术岗位人员；三、四级管理岗位人员 | 经济舱 | 一等座 | 一等座/动卧 | 软卧/一等卧 | 软卧/一等卧 | 二等舱"
+    },
+    {
+      "evidence_id": "SYSU-005:B009",
+      "source_id": "SYSU-005",
+      "block_id": "B009",
+      "chunk_id": "SYSU-005-B009-part-00",
+      "source_text": "使用其他经费出差 | 其他人员 | 经济舱 | 二等座 | 二等座 | 硬卧/二等卧 | 硬卧/二等卧 | 三等舱"
+    },
+    {
+      "evidence_id": "SYSU-005:B011",
+      "source_id": "SYSU-005",
+      "block_id": "B011",
+      "chunk_id": "SYSU-005-B011-part-00",
+      "source_text": "1．乘坐长途汽车等其他交通工具的，凭票据实报销。"
+    },
+    {
+      "evidence_id": "SYSU-006:B004",
+      "source_id": "SYSU-006",
+      "block_id": "B004",
+      "chunk_id": "SYSU-006-B004-part-00",
+      "source_text": "分类：使用竞争性科研经费出差 | 城市：北京市 | 院士及相当于院士人员；二级以上管理岗位人员：1650 元/人·天 | 四级以上专业技术岗位人员；三、四级管理岗位人员：975 元/人·天 | 其他人员：750 元/人·天"
+    },
+    {
+      "evidence_id": "SYSU-006:B005",
+      "source_id": "SYSU-006",
+      "block_id": "B005",
+      "chunk_id": "SYSU-006-B005-part-00",
+      "source_text": "分类：使用竞争性科研经费出差 | 城市：上海市 | 院士及相当于院士人员；二级以上管理岗位人员：1650 元/人·天 | 四级以上专业技术岗位人员；三、四级管理岗位人员：975 元/人·天 | 其他人员：750 元/人·天"
+    },
+    {
+      "evidence_id": "SYSU-006:B006",
+      "source_id": "SYSU-006",
+      "block_id": "B006",
+      "chunk_id": "SYSU-006-B006-part-00",
+      "source_text": "分类：使用竞争性科研经费出差 | 城市：广州市 | 院士及相当于院士人员；二级以上管理岗位人员：1650 元/人·天 | 四级以上专业技术岗位人员；三、四级管理岗位人员：975 元/人·天 | 其他人员：750 元/人·天"
+    },
+    {
+      "evidence_id": "SYSU-006:B007",
+      "source_id": "SYSU-006",
+      "block_id": "B007",
+      "chunk_id": "SYSU-006-B007-part-00",
+      "source_text": "分类：使用竞争性科研经费出差 | 城市：深圳市 | 院士及相当于院士人员；二级以上管理岗位人员：1650 元/人·天 | 四级以上专业技术岗位人员；三、四级管理岗位人员：975 元/人·天 | 其他人员：750 元/人·天"
+    },
+    {
+      "evidence_id": "SYSU-006:B008",
+      "source_id": "SYSU-006",
+      "block_id": "B008",
+      "chunk_id": "SYSU-006-B008-part-00",
+      "source_text": "分类：使用竞争性科研经费出差 | 城市：三亚市 | 院士及相当于院士人员；二级以上管理岗位人员：1650 元/人·天 | 四级以上专业技术岗位人员；三、四级管理岗位人员：975 元/人·天 | 其他人员：750 元/人·天"
+    },
+    {
+      "evidence_id": "SYSU-006:B009",
+      "source_id": "SYSU-006",
+      "block_id": "B009",
+      "chunk_id": "SYSU-006-B009-part-00",
+      "source_text": "分类：使用竞争性科研经费出差 | 城市：其他 | 院士及相当于院士人员；二级以上管理岗位人员：1350 元/人·天 | 四级以上专业技术岗位人员；三、四级管理岗位人员：750 元/人·天 | 其他人员：600 元/人·天"
+    },
+    {
+      "evidence_id": "SYSU-006:B010",
+      "source_id": "SYSU-006",
+      "block_id": "B010",
+      "chunk_id": "SYSU-006-B010-part-00",
+      "source_text": "分类：使用其他经费出差 | 城市：北京市 | 院士及相当于院士人员；二级以上管理岗位人员：1100 元/人·天 | 四级以上专业技术岗位人员；三、四级管理岗位人员：650 元/人·天 | 其他人员：500 元/人·天"
+    },
+    {
+      "evidence_id": "SYSU-006:B011",
+      "source_id": "SYSU-006",
+      "block_id": "B011",
+      "chunk_id": "SYSU-006-B011-part-00",
+      "source_text": "分类：使用其他经费出差 | 城市：上海市 | 院士及相当于院士人员；二级以上管理岗位人员：1100 元/人·天 | 四级以上专业技术岗位人员；三、四级管理岗位人员：650 元/人·天 | 其他人员：500 元/人·天"
+    },
+    {
+      "evidence_id": "SYSU-006:B012",
+      "source_id": "SYSU-006",
+      "block_id": "B012",
+      "chunk_id": "SYSU-006-B012-part-00",
+      "source_text": "分类：使用其他经费出差 | 城市：广州市 | 院士及相当于院士人员；二级以上管理岗位人员：1100 元/人·天 | 四级以上专业技术岗位人员；三、四级管理岗位人员：650 元/人·天 | 其他人员：500 元/人·天"
+    },
+    {
+      "evidence_id": "SYSU-006:B013",
+      "source_id": "SYSU-006",
+      "block_id": "B013",
+      "chunk_id": "SYSU-006-B013-part-00",
+      "source_text": "分类：使用其他经费出差 | 城市：深圳市 | 院士及相当于院士人员；二级以上管理岗位人员：1100 元/人·天 | 四级以上专业技术岗位人员；三、四级管理岗位人员：650 元/人·天 | 其他人员：500 元/人·天"
+    },
+    {
+      "evidence_id": "SYSU-006:B014",
+      "source_id": "SYSU-006",
+      "block_id": "B014",
+      "chunk_id": "SYSU-006-B014-part-00",
+      "source_text": "分类：使用其他经费出差 | 城市：三亚市 | 院士及相当于院士人员；二级以上管理岗位人员：1100 元/人·天 | 四级以上专业技术岗位人员；三、四级管理岗位人员：650 元/人·天 | 其他人员：500 元/人·天"
+    },
+    {
+      "evidence_id": "SYSU-006:B015",
+      "source_id": "SYSU-006",
+      "block_id": "B015",
+      "chunk_id": "SYSU-006-B015-part-00",
+      "source_text": "分类：使用其他经费出差 | 城市：其他 | 院士及相当于院士人员；二级以上管理岗位人员：900 元/人·天 | 四级以上专业技术岗位人员；三、四级管理岗位人员：500 元/人·天 | 其他人员：400 元/人·天"
+    },
+    {
+      "evidence_id": "SYSU-007:B042",
+      "source_id": "SYSU-007",
+      "block_id": "B042",
+      "chunk_id": "SYSU-007-B042-part-00",
+      "source_text": "伙食补助费 | 包干标准 | 1. 按公务出差实际自然（日历）天数包干发放：西藏、青海、新疆120元/人·天，其他地区100元/人·天。2. 在途期间的伙食补助费按照当天最后到达目的地的标准报销。"
+    },
+    {
+      "evidence_id": "SYSU-007:B043",
+      "source_id": "SYSU-007",
+      "block_id": "B043",
+      "chunk_id": "SYSU-007-B043-part-00",
+      "source_text": "伙食补助费 | 核减要求 | 已由对方单位承担伙食费用的，出差人不得在学校重复领取伙食补助费，按照每人每正餐（不含早餐）40元核减，对方单位按照公务接待规定安排的一次工作餐可不核减。"
+    },
+    {
+      "evidence_id": "SYSU-007:B047",
+      "source_id": "SYSU-007",
+      "block_id": "B047",
+      "chunk_id": "SYSU-007-B047-part-00",
+      "source_text": "报销方式 | 以下两种报销方式，单个出差人同一次出差过程限选同一种：1. 按照出差自然（日历）天数计算，每人每天80元包干使用。2. 凭票实报实销（同城租车属于市内交通费）。"
+    },
+    {
+      "evidence_id": "SYSU-007:B048",
+      "source_id": "SYSU-007",
+      "block_id": "B048",
+      "chunk_id": "SYSU-007-B048-part-00",
+      "source_text": "核减要求 | 1. 已由对方单位承担市内交通费用的，出差人不得在学校重复报销市内交通费，市内交通补助费按照每人每半天40元核减。2. 出差人以差旅费名义领取市内交通补助费的，不得再以日常公务活动名义额外或重复报销相关市内交通票据。"
+    },
+    {
+      "evidence_id": "SYSU-007:B051",
+      "source_id": "SYSU-007",
+      "block_id": "B051",
+      "chunk_id": "SYSU-007-B051-part-00",
+      "source_text": "报销标准 | 1. 跨城租车属于城市间交通费，可凭票据实报销，且出差期间的市内交通费可以全程领取补助或者凭票实报“二选一”；出差期间全程租车的不得领取市内交通补助费。2. 同城租车属于市内交通费，按照市内交通费相关报销规定执行，出差期间已领取市内交通补助费的不得额外凭票报销租车费。3. 租船费（含船时费）凭票据实报销，已包含伙食的，出差人不得重复领取伙食补助费。"
+    },
+    {
+      "evidence_id": "SYSU-008:B003",
+      "source_id": "SYSU-008",
+      "block_id": "B003",
+      "chunk_id": "SYSU-008-B003-part-00",
+      "source_text": "1 | 城市间交通费票据 | （1）机票：航空运输电子客票行程单（蓝底）或者税务发票。① 税务发票需注明航班号、舱位等级、乘机人、时间、地点及“公务机票/GP***”字样（如需）；未注明的需另附购票订单详情。② 应买未买公务机票的，按照票面金额与同一航班同一舱位全价票8.8折孰低的原则报销。③ 退票费可使用航空公司或机票销售代理机构开具的退款单据（如退票误机变更单等）或发票作为报销凭证。（2）车（船）票：运输票据或者税务发票。① 铁路客票电子发票下载：在12306APP点击“我的”→点击“电子发票”→点击“开具电子发票”，下载时选择PDF格式，便于全线上报销。退票费也可开具电子发票。② 铁路客票纸质报销凭证领取：在开车前或乘车日期之日起180日内，凭购票时使用的有效身份证件到车站售票窗口、自动售票机领取。退票收费凭证只能到车站售票窗口领取。③ 铁路客票电子发票和纸质报销凭证不能同时开具。"
+    },
+    {
+      "evidence_id": "SYSU-008:B004",
+      "source_id": "SYSU-008",
+      "block_id": "B004",
+      "chunk_id": "SYSU-008-B004-part-00",
+      "source_text": "2 | 住宿费票据 | （1）住宿费发票应注明住宿天数（或时间）、人数（或房间数）、单价等基本信息。（2）票面未能体现上述信息的，需提供住宿清单或订单详情或在发票上据实说明。"
+    },
+    {
+      "evidence_id": "SYSU-008:B005",
+      "source_id": "SYSU-008",
+      "block_id": "B005",
+      "chunk_id": "SYSU-008-B005-part-00",
+      "source_text": "3 | 市内交通费票据（如有） | （1）如有连号的士票或同一日期同一车牌的士票，需解释原因。（2）网约车平台开具的发票，需提供行程单。"
+    },
+    {
+      "evidence_id": "SYSU-008:B006",
+      "source_id": "SYSU-008",
+      "block_id": "B006",
+      "chunk_id": "SYSU-008-B006-part-00",
+      "source_text": "4 | 租车（船）票据（如有） | （1）发票应在“备注”栏中注明用车（船）具体信息，或另附出租方出具的用车（船）记录单。其中，用车信息须列明所租用车辆的车牌号、车型、租用时间、行程地点、里程费用等内容；用船信息须列明所租用船舶的船牌号、登记吨位、租用时间（含备航、出港、回港时间）、航程地点、里程费用、是否包含伙食等内容。（2）单次行程租赁费用≥20000元，需提供学校与出租方签订的车辆（船舶）租赁合同。因临时租用等特殊原因需补签合同的，报销时须说明相关情况及理由。（3）燃油费、通行费、停车费、司机（船员）食宿费等需由承租方承担的，应在出租方出具的有关凭证附件中明确，并与租车（船）费一并报销。"
+    },
+    {
+      "evidence_id": "SYSU-008:B009",
+      "source_id": "SYSU-008",
+      "block_id": "B009",
+      "chunk_id": "SYSU-008-B009-part-00",
+      "source_text": "7 | 佐证材料（如有） | （1）报销涉及会议注册费（会务费）或参训费的，需提供写明注册费、会务费或参训费金额的会议/培训通知、发票。（2）差旅活动存在特殊审批事项的，报销时需提供相关审批材料。"
+    },
+    {
+      "evidence_id": "SYSU-015:B003",
+      "source_id": "SYSU-015",
+      "block_id": "B003",
+      "chunk_id": "SYSU-015-B003-part-00",
+      "source_text": "自然（日历）天数是指出差人从出发当天零时起，到完成任务后返回常驻地当天24时止的日历实际天数，出发和返回的当天均按一整天计算。例如，甲某出差，5日晚上23时出发，当月8日凌晨1时返回，则此人出差的自然天数应为4天。"
+    },
+    {
+      "evidence_id": "SYSU-016:B002",
+      "source_id": "SYSU-016",
+      "block_id": "B002",
+      "chunk_id": "SYSU-016-B002-part-00",
+      "source_text": "回答：不核减。住宿费在规定的标准内据实报销。"
+    },
+    {
+      "evidence_id": "SYSU-017:B002",
+      "source_id": "SYSU-017",
+      "block_id": "B002",
+      "chunk_id": "SYSU-017-B002-part-00",
+      "source_text": "回答：按各个出差人在网报单上所填报的实际情况报销。单个出差人同一次出差过程限选同一种报销方式：按每人每天80元领取补助或者凭票据实报销。"
+    },
+    {
+      "evidence_id": "SYSU-030:B003",
+      "source_id": "SYSU-030",
+      "block_id": "B003",
+      "chunk_id": "SYSU-030-B003-part-00",
+      "source_text": "（1）已由对方单位承担市内交通费用的，出差人不得在学校重复报销市内交通费，市内交通补助费按照每人每半天40元核减。"
+    },
+    {
+      "evidence_id": "SYSU-030:B004",
+      "source_id": "SYSU-030",
+      "block_id": "B004",
+      "chunk_id": "SYSU-030-B004-part-00",
+      "source_text": "（2）已由对方单位承担伙食费用的，出差人不得在学校重复领取伙食补助费，按照每人每正餐（不含早餐）40元核减，对方单位按照公务接待规定安排的一次工作餐可不核减。"
+    },
+    {
+      "evidence_id": "SYSU-030:B005",
+      "source_id": "SYSU-030",
+      "block_id": "B005",
+      "chunk_id": "SYSU-030-B005-part-00",
+      "source_text": "（3）出差人参加会议或培训，举办单位承担伙食费用的，只发放出差人在途期间的伙食补助费；举办单位统一安排伙食但需由出差人承担伙食费用的，出差人凭举办单位出具的有效证明，可凭票据实报销伙食费，不受标准额度限制；主办单位不承担伙食费用或未注明伙食安排的，伙食补助费按公务实际天数计发。"
+    }
+  ],
+  "transport_class_rules": [
+    {
+      "rule_id": "RULE-TRANSPORT-COMPETITIVE-SENIOR",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-005:B004"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "席别结构化翻译已核对；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "funding_type": "competitive_research",
+      "traveler_category": "academician_or_management_grade_2_plus",
+      "allowed_classes": {
+        "air": ["first_class", "business_class"],
+        "high_speed_or_intercity_train": ["business_seat", "premium_seat"],
+        "d_train": ["business_seat", "premium_seat", "deluxe_sleeper"],
+        "z_or_t_train": ["deluxe_sleeper"],
+        "k_train": ["soft_sleeper", "first_class_sleeper"],
+        "ship": ["first_class_cabin"]
+      }
+    },
+    {
+      "rule_id": "RULE-TRANSPORT-COMPETITIVE-MIDDLE",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-005:B005"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "席别结构化翻译已核对；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "funding_type": "competitive_research",
+      "traveler_category": "professional_grade_4_plus_or_management_grade_3_4",
+      "allowed_classes": {
+        "air": ["business_class"],
+        "high_speed_or_intercity_train": ["business_seat", "premium_seat"],
+        "d_train": ["business_seat", "premium_seat", "deluxe_sleeper"],
+        "z_or_t_train": ["deluxe_sleeper"],
+        "k_train": ["soft_sleeper", "first_class_sleeper"],
+        "ship": ["first_class_cabin"]
+      }
+    },
+    {
+      "rule_id": "RULE-TRANSPORT-COMPETITIVE-OTHER",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-005:B006"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "席别结构化翻译已核对；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "funding_type": "competitive_research",
+      "traveler_category": "other",
+      "allowed_classes": {
+        "air": ["economy_class"],
+        "high_speed_or_intercity_train": ["first_class_seat"],
+        "d_train": ["first_class_seat", "overnight_sleeper"],
+        "z_or_t_train": ["soft_sleeper", "first_class_sleeper"],
+        "k_train": ["soft_sleeper", "first_class_sleeper"],
+        "ship": ["second_class_cabin"]
+      }
+    },
+    {
+      "rule_id": "RULE-TRANSPORT-OTHER-FUNDS-SENIOR",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-005:B007"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "席别结构化翻译已核对；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "funding_type": "other",
+      "traveler_category": "academician_or_management_grade_2_plus",
+      "allowed_classes": {
+        "air": ["first_class", "business_class"],
+        "high_speed_or_intercity_train": ["business_seat", "premium_seat"],
+        "d_train": ["business_seat", "premium_seat", "deluxe_sleeper"],
+        "z_or_t_train": ["deluxe_sleeper"],
+        "k_train": ["soft_sleeper", "first_class_sleeper"],
+        "ship": ["first_class_cabin"]
+      }
+    },
+    {
+      "rule_id": "RULE-TRANSPORT-OTHER-FUNDS-MIDDLE",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-005:B008"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "席别结构化翻译已核对；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "funding_type": "other",
+      "traveler_category": "professional_grade_4_plus_or_management_grade_3_4",
+      "allowed_classes": {
+        "air": ["economy_class"],
+        "high_speed_or_intercity_train": ["first_class_seat"],
+        "d_train": ["first_class_seat", "overnight_sleeper"],
+        "z_or_t_train": ["soft_sleeper", "first_class_sleeper"],
+        "k_train": ["soft_sleeper", "first_class_sleeper"],
+        "ship": ["second_class_cabin"]
+      }
+    },
+    {
+      "rule_id": "RULE-TRANSPORT-OTHER-FUNDS-OTHER",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-005:B009"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "席别结构化翻译已核对；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "funding_type": "other",
+      "traveler_category": "other",
+      "allowed_classes": {
+        "air": ["economy_class"],
+        "high_speed_or_intercity_train": ["second_class_seat"],
+        "d_train": ["second_class_seat"],
+        "z_or_t_train": ["hard_sleeper", "second_class_sleeper"],
+        "k_train": ["hard_sleeper", "second_class_sleeper"],
+        "ship": ["third_class_cabin"]
+      }
+    }
+  ],
+  "transport_actual_expense_rules": [
+    {
+      "rule_id": "RULE-TRANSPORT-BUS-ACTUAL",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-005:B011"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "据票实报条件已结构化；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "transport_modes": ["bus", "other"]
+    },
+    {
+      "rule_id": "RULE-TRANSPORT-RENTAL-ACTUAL",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-007:B051", "SYSU-008:B006"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-26",
+        "review_note": "租车无统一金额封顶、按同城或跨城归类并凭票据实报销；用车记录和20000元合同门槛已绑定证据，来源有效日期未知，正式执行仍需治理。"
+      },
+      "transport_modes": ["other"],
+      "service_classes": ["rental_vehicle_actual_expense"]
+    }
+  ],
+  "lodging_limit_rules": [
+    {
+      "rule_id": "RULE-LODGING-COMPETITIVE-NAMED-CITIES",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-006:B004", "SYSU-006:B005", "SYSU-006:B006", "SYSU-006:B007", "SYSU-006:B008"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "住宿限额表已逐城市核对；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "funding_type": "competitive_research",
+      "destination_scope": "named_cities",
+      "named_cities": ["北京市", "上海市", "广州市", "深圳市", "三亚市"],
+      "rates_fen_per_person_day": {
+        "academician_or_management_grade_2_plus": 165000,
+        "professional_grade_4_plus_or_management_grade_3_4": 97500,
+        "other": 75000
+      }
+    },
+    {
+      "rule_id": "RULE-LODGING-COMPETITIVE-OTHER-CITIES",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-006:B009"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "住宿限额表其他城市行已核对；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "funding_type": "competitive_research",
+      "destination_scope": "other_cities",
+      "excluded_cities": ["北京市", "上海市", "广州市", "深圳市", "三亚市"],
+      "rates_fen_per_person_day": {
+        "academician_or_management_grade_2_plus": 135000,
+        "professional_grade_4_plus_or_management_grade_3_4": 75000,
+        "other": 60000
+      }
+    },
+    {
+      "rule_id": "RULE-LODGING-OTHER-FUNDS-NAMED-CITIES",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-006:B010", "SYSU-006:B011", "SYSU-006:B012", "SYSU-006:B013", "SYSU-006:B014"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "住宿限额表已逐城市核对；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "funding_type": "other",
+      "destination_scope": "named_cities",
+      "named_cities": ["北京市", "上海市", "广州市", "深圳市", "三亚市"],
+      "rates_fen_per_person_day": {
+        "academician_or_management_grade_2_plus": 110000,
+        "professional_grade_4_plus_or_management_grade_3_4": 65000,
+        "other": 50000
+      }
+    },
+    {
+      "rule_id": "RULE-LODGING-OTHER-FUNDS-OTHER-CITIES",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-006:B015"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "住宿限额表其他城市行已核对；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "funding_type": "other",
+      "destination_scope": "other_cities",
+      "excluded_cities": ["北京市", "上海市", "广州市", "深圳市", "三亚市"],
+      "rates_fen_per_person_day": {
+        "academician_or_management_grade_2_plus": 90000,
+        "professional_grade_4_plus_or_management_grade_3_4": 50000,
+        "other": 40000
+      }
+    }
+  ],
+  "allowance_rules": [
+    {
+      "rule_id": "RULE-MEAL-DAILY-ALLOWANCE",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-007:B042"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "分地区日补助金额已结构化；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "category": "meals",
+      "calculation_code": "meal_daily_allowance_by_destination",
+      "amount_fen": 10000,
+      "special_destination_provinces": ["西藏自治区", "青海省", "新疆维吾尔自治区"],
+      "special_amount_fen": 12000,
+      "unit": "per_person_day"
+    },
+    {
+      "rule_id": "RULE-MEAL-COVERED-REGULAR-MEAL-DEDUCTION",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-007:B043", "SYSU-030:B004"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "正餐核减规则由两处公开指引交叉核对；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "category": "meals",
+      "calculation_code": "meal_deduction_per_covered_regular_meal",
+      "amount_fen": 4000,
+      "unit": "per_covered_regular_meal",
+      "excluded_meal_types": ["breakfast"],
+      "reception_work_meal_may_be_exempt": true
+    },
+    {
+      "rule_id": "RULE-LOCAL-TRANSPORT-DAILY-ALLOWANCE",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-007:B047", "SYSU-017:B002"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "日补助金额与二选一条件已交叉核对；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "category": "local_transport",
+      "calculation_code": "local_transport_daily_allowance",
+      "amount_fen": 8000,
+      "unit": "per_person_day"
+    },
+    {
+      "rule_id": "RULE-LOCAL-TRANSPORT-COVERED-HALF-DAY-DEDUCTION",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-007:B048", "SYSU-030:B003"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "半天核减规则由两处公开指引交叉核对；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "category": "local_transport",
+      "calculation_code": "local_transport_deduction_per_covered_half_day",
+      "amount_fen": 4000,
+      "unit": "per_covered_half_day"
+    }
+  ],
+  "behavior_rules": [
+    {
+      "rule_id": "RULE-NATURAL-DAYS-INCLUSIVE",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-015:B003"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "自然天数首尾均计一天的含义已结构化；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "behavior_code": "natural_days_are_inclusive"
+    },
+    {
+      "rule_id": "RULE-LODGING-BREAKFAST-NO-MEAL-DEDUCTION",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-016:B002"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "住宿含早不核减已结构化；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "behavior_code": "lodging_breakfast_does_not_reduce_meal_allowance"
+    },
+    {
+      "rule_id": "RULE-LOCAL-TRANSPORT-METHOD-EXCLUSIVE",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-007:B047", "SYSU-017:B002"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "按天补助与凭票实报二选一已结构化；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "behavior_code": "local_transport_methods_are_mutually_exclusive"
+    },
+    {
+      "rule_id": "RULE-CONFERENCE-ORGANIZER-MEALS-TRANSIT-ONLY",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-030:B005"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "会议培训由举办单位承担伙食时仅发在途补助的条件已结构化；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "behavior_code": "conference_meals_paid_by_organizer_limit_allowance_to_transit"
+    }
+  ],
+  "material_rules": [
+    {
+      "rule_id": "RULE-MATERIAL-TRANSPORT-TICKET",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-008:B003"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "城市间交通票据要求已结构化；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "category": "transport",
+      "trigger": "always",
+      "required_any": ["transport_ticket", "boarding_or_travel_receipt"]
+    },
+    {
+      "rule_id": "RULE-MATERIAL-LODGING-INVOICE",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-008:B004"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "住宿发票及关键字段要求已结构化；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "category": "lodging",
+      "trigger": "always",
+      "required_all": ["lodging_invoice"],
+      "required_key_fields": ["dates_or_time", "occupant_or_room_count", "unit_price"]
+    },
+    {
+      "rule_id": "RULE-MATERIAL-LODGING-DETAIL-FALLBACK",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-008:B004"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "发票字段不足时的清单或订单替代材料已结构化；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "category": "lodging",
+      "trigger": "lodging_invoice_missing_required_fields",
+      "required_any": ["lodging_itemized_bill", "lodging_order"]
+    },
+    {
+      "rule_id": "RULE-MATERIAL-LOCAL-TRANSPORT-TICKET",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-008:B005"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "市内交通凭票实报的票据要求已结构化；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "category": "local_transport",
+      "trigger": "local_transport_actual_expense",
+      "required_all": ["local_transport_ticket"]
+    },
+    {
+      "rule_id": "RULE-MATERIAL-RIDE-HAILING-ITINERARY",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-008:B005"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "网约车发票需行程单的条件已结构化；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "category": "local_transport",
+      "trigger": "ride_hailing_actual_expense",
+      "required_all": ["travel_itinerary"]
+    },
+    {
+      "rule_id": "RULE-MATERIAL-TAXI-RISK-EXPLANATION",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-008:B005"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "连号或同日同车牌只触发解释要求，不自动认定重复报销；来源生效日期未知。"
+      },
+      "category": "local_transport",
+      "trigger": "taxi_sequence_or_same_day_same_plate_risk",
+      "requires_user_explanation": true
+    },
+    {
+      "rule_id": "RULE-MATERIAL-MEAL-CALCULATION-FACTS",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-007:B042", "SYSU-007:B043", "SYSU-015:B003"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-26",
+        "review_note": "餐费金额计算所需的目的地区域、自然日、人数及他方供餐人次已结构化；来源有效日期未知，正式执行仍需治理。"
+      },
+      "category": "meals",
+      "trigger": "always",
+      "required_all": ["travel_itinerary"],
+      "required_key_fields": [
+        "destination_province",
+        "natural_days",
+        "traveler_count",
+        "covered_regular_meal_person_count"
+      ]
+    },
+    {
+      "rule_id": "RULE-MATERIAL-CONFERENCE-TRAINING-NOTICE",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-008:B009"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "会议注册费或参训费的通知材料要求已结构化；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "category": "meals",
+      "trigger": "conference_or_training_fee_claimed",
+      "required_all": ["conference_or_training_notice"]
+    },
+    {
+      "rule_id": "RULE-MATERIAL-SPECIAL-APPROVAL",
+      "rule_version": "1.0.0",
+      "evidence_ids": ["SYSU-008:B009"],
+      "review": {
+        "translation_status": "approved_structured_translation",
+        "current_applicability_status": "validity_unknown",
+        "reviewed_on": "2026-10-23",
+        "review_note": "特殊审批事项的审批材料要求已结构化；来源生效日期未知，当前自动执行仍受阻。"
+      },
+      "category": "lodging",
+      "trigger": "special_approval_or_exception_claimed",
+      "required_all": ["prior_approval"]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "portfolio-demo-manifest-1",
+  "package_version": "portfolio-v1",
+  "mode_label": "演示模式",
+  "contains_real_personal_data": false,
+  "material_count": 5,
+  "files": [
+    {
+      "path": "materials/01-rail-ticket-test.png",
+      "size_bytes": 245832,
+      "sha256": "15a4d053a25ba7a5456cf864453fd8a74df30a732a567a13b8d5e0a69039bfce",
+      "media_type": "image/png",
+      "synthetic": true,
+      "contains_real_personal_data": false
+    },
+    {
+      "path": "materials/02-hotel-invoice-test.pdf",
+      "size_bytes": 308221,
+      "sha256": "bd4a24d141ddea3ddbc29b87927094da770fe581e11179c2443d6b9741f02e61",
+      "media_type": "application/pdf",
+      "synthetic": true,
+      "contains_real_personal_data": false
+    },
+    {
+      "path": "materials/03-hotel-itemized-bill-test.png",
+      "size_bytes": 248502,
+      "sha256": "bbbb282c8b34bb62afa356730b5305491d9b307da9ce54c29ab409929334eec5",
+      "media_type": "image/png",
+      "synthetic": true,
+      "contains_real_personal_data": false
+    },
+    {
+      "path": "materials/04-meal-itinerary-test.pdf",
+      "size_bytes": 339484,
+      "sha256": "94e9e8c2b6b95edba914a61dc990512ce8394b6c45ba2ccdc03a0d08f44aaba5",
+      "media_type": "application/pdf",
+      "synthetic": true,
+      "contains_real_personal_data": false
+    },
+    {
+      "path": "materials/05-local-transport-ticket-test.png",
+      "size_bytes": 257275,
+      "sha256": "edf2b0ff473f6c4a75edab863b5c87538eb4b5c28f34fc65cf754db8f9ec1190",
+      "media_type": "image/png",
+      "synthetic": true,
+      "contains_real_personal_data": false
+    }
+  ],
+  "runtime_files": [
+    {
+      "path": "runtime/source-backed-rule-catalog-v1.json",
+      "size_bytes": 41203,
+      "sha256": "053e17f6044e3575dffe4bbe0da8258b6282abc2014ea5a7226ad94076f6d200",
+      "media_type": "application/json",
+      "reviewed_runtime_configuration": true,
+      "contains_real_personal_data": false
+    }
+  ]
+}

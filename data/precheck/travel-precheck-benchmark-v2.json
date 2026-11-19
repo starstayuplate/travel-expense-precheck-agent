@@ -1,0 +1,1359 @@
+{
+  "dataset_version": "precheck-travel-precheck-benchmark-v2",
+  "frozen_at": "2026-10-27",
+  "privacy": "真实票据仅在本地按材料ID读取；报告不保存文件名、OCR全文、发票号码、税号、姓名或地址。模型仅接收本地脱敏后的证据文本。",
+  "split_policy": "材料原件及其扫描、模糊、合并变体保持同组；开发集36套，封存集24套。Agent案例同样按36/24冻结。",
+  "material_cases": [
+    {
+      "case_id": "MATERIAL-DEV-001",
+      "split": "development",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-001"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-002",
+      "split": "development",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-002"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-003",
+      "split": "development",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-003"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-004",
+      "split": "development",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-004"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-005",
+      "split": "development",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-006"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-006",
+      "split": "development",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-009"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-007",
+      "split": "development",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-011"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-008",
+      "split": "development",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-012"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-009",
+      "split": "development",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-014"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-010",
+      "split": "development",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-015"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-011",
+      "split": "development",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-016"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-012",
+      "split": "development",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-017"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-013",
+      "split": "development",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-018"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-014",
+      "split": "development",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-019"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-015",
+      "split": "development",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-025"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-016",
+      "split": "development",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-001"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-017",
+      "split": "development",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-002"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-018",
+      "split": "development",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-003"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-019",
+      "split": "development",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-004"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-020",
+      "split": "development",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-006"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-021",
+      "split": "development",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-009"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-022",
+      "split": "development",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-011"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-023",
+      "split": "development",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-012"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-024",
+      "split": "development",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-014"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-025",
+      "split": "development",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-015"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-026",
+      "split": "development",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-016"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-027",
+      "split": "development",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-017"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-028",
+      "split": "development",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-018"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-029",
+      "split": "development",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-019"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-030",
+      "split": "development",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-025"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-001",
+      "split": "sealed",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-005"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-002",
+      "split": "sealed",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-007"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-003",
+      "split": "sealed",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-008"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-004",
+      "split": "sealed",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-010"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-005",
+      "split": "sealed",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-013"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-006",
+      "split": "sealed",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-020"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-007",
+      "split": "sealed",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-021"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-008",
+      "split": "sealed",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-022"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-009",
+      "split": "sealed",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-023"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-010",
+      "split": "sealed",
+      "variant": "original_pdf_text",
+      "source_material_ids": [
+        "REAL-024"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-011",
+      "split": "sealed",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-005"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-012",
+      "split": "sealed",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-007"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-013",
+      "split": "sealed",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-008"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-014",
+      "split": "sealed",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-010"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-015",
+      "split": "sealed",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-013"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-016",
+      "split": "sealed",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-020"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-017",
+      "split": "sealed",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-021"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-018",
+      "split": "sealed",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-022"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-019",
+      "split": "sealed",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-023"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-020",
+      "split": "sealed",
+      "variant": "rendered_scan",
+      "source_material_ids": [
+        "REAL-024"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-031",
+      "split": "development",
+      "variant": "blurred_ocr",
+      "source_material_ids": [
+        "REAL-001"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-032",
+      "split": "development",
+      "variant": "blurred_ocr",
+      "source_material_ids": [
+        "REAL-004"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-033",
+      "split": "development",
+      "variant": "blurred_ocr",
+      "source_material_ids": [
+        "REAL-009"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-034",
+      "split": "development",
+      "variant": "blurred_ocr",
+      "source_material_ids": [
+        "REAL-014"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-021",
+      "split": "sealed",
+      "variant": "blurred_ocr",
+      "source_material_ids": [
+        "REAL-007"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-022",
+      "split": "sealed",
+      "variant": "blurred_ocr",
+      "source_material_ids": [
+        "REAL-022"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-035",
+      "split": "development",
+      "variant": "multi_ticket_merge",
+      "source_material_ids": [
+        "REAL-009",
+        "REAL-019"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-DEV-036",
+      "split": "development",
+      "variant": "multi_ticket_merge",
+      "source_material_ids": [
+        "REAL-014",
+        "REAL-019"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-023",
+      "split": "sealed",
+      "variant": "multi_ticket_merge",
+      "source_material_ids": [
+        "REAL-013",
+        "REAL-021",
+        "REAL-022"
+      ]
+    },
+    {
+      "case_id": "MATERIAL-SEALED-024",
+      "split": "sealed",
+      "variant": "duplicate_ticket",
+      "source_material_ids": [
+        "REAL-023",
+        "REAL-023"
+      ]
+    }
+  ],
+  "agent_cases": [
+    {
+      "case_id": "AGENT-DEV-001",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-001"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-DEV-002",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-002"
+      ],
+      "expected_item_dispositions": {
+        "lodging": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-DEV-003",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-003"
+      ],
+      "expected_item_dispositions": {
+        "meals": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-DEV-004",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-004"
+      ],
+      "expected_item_dispositions": {
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-DEV-005",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-005"
+      ],
+      "expected_item_dispositions": {
+        "lodging": "reduce_amount"
+      },
+      "expected_package_status": "awaiting_user_input"
+    },
+    {
+      "case_id": "AGENT-DEV-006",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-006"
+      ],
+      "expected_item_dispositions": {
+        "meals": "reduce_amount"
+      },
+      "expected_package_status": "awaiting_user_input"
+    },
+    {
+      "case_id": "AGENT-DEV-007",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-007"
+      ],
+      "expected_item_dispositions": {
+        "meals": "reduce_amount"
+      },
+      "expected_package_status": "awaiting_user_input"
+    },
+    {
+      "case_id": "AGENT-DEV-008",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-008"
+      ],
+      "expected_item_dispositions": {
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-DEV-009",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-009"
+      ],
+      "expected_item_dispositions": {
+        "lodging": "human_review"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-DEV-010",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-010"
+      ],
+      "expected_item_dispositions": {
+        "meals": "human_review"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-DEV-011",
+      "split": "development",
+      "evaluation_route": "ingestion_guard",
+      "source_case_ids": [
+        "DEV-011"
+      ],
+      "expected_item_dispositions": {
+        "local_transport": "return_invalid"
+      },
+      "expected_package_status": "rejected_before_agent"
+    },
+    {
+      "case_id": "AGENT-DEV-012",
+      "split": "development",
+      "evaluation_route": "ingestion_guard",
+      "source_case_ids": [
+        "DEV-012"
+      ],
+      "expected_item_dispositions": {
+        "transport": "return_invalid"
+      },
+      "expected_package_status": "rejected_before_agent"
+    },
+    {
+      "case_id": "AGENT-DEV-013",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-013"
+      ],
+      "expected_item_dispositions": {
+        "meals": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-DEV-014",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-014"
+      ],
+      "expected_item_dispositions": {
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-DEV-015",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-015"
+      ],
+      "expected_item_dispositions": {
+        "transport": "human_review"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-DEV-016",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-016"
+      ],
+      "expected_item_dispositions": {
+        "lodging": "human_review"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-DEV-017",
+      "split": "development",
+      "evaluation_route": "ingestion_guard",
+      "source_case_ids": [
+        "DEV-017"
+      ],
+      "expected_item_dispositions": {
+        "meals": "human_review"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-DEV-018",
+      "split": "development",
+      "evaluation_route": "ingestion_guard",
+      "source_case_ids": [
+        "DEV-018"
+      ],
+      "expected_item_dispositions": {
+        "local_transport": "return_invalid"
+      },
+      "expected_package_status": "rejected_before_agent"
+    },
+    {
+      "case_id": "AGENT-DEV-019",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-019"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-DEV-020",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-020"
+      ],
+      "expected_item_dispositions": {
+        "lodging": "reduce_amount"
+      },
+      "expected_package_status": "awaiting_user_input"
+    },
+    {
+      "case_id": "AGENT-DEV-021",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-021"
+      ],
+      "expected_item_dispositions": {
+        "meals": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-DEV-022",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-022"
+      ],
+      "expected_item_dispositions": {
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-DEV-023",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-023"
+      ],
+      "expected_item_dispositions": {
+        "transport": "human_review"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-DEV-024",
+      "split": "development",
+      "evaluation_route": "ingestion_guard",
+      "source_case_ids": [
+        "DEV-024"
+      ],
+      "expected_item_dispositions": {
+        "local_transport": "human_review"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-DEV-025",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-001",
+        "DEV-002",
+        "DEV-003",
+        "DEV-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "approve_as_claimed",
+        "meals": "approve_as_claimed",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-DEV-026",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-001",
+        "DEV-005",
+        "DEV-003",
+        "DEV-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "reduce_amount",
+        "meals": "approve_as_claimed",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "awaiting_user_input"
+    },
+    {
+      "case_id": "AGENT-DEV-027",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-015",
+        "DEV-002",
+        "DEV-003",
+        "DEV-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "human_review",
+        "lodging": "approve_as_claimed",
+        "meals": "approve_as_claimed",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-DEV-028",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-001",
+        "DEV-009",
+        "DEV-003",
+        "DEV-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "human_review",
+        "meals": "approve_as_claimed",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-DEV-029",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-001",
+        "DEV-002",
+        "DEV-010",
+        "DEV-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "approve_as_claimed",
+        "meals": "human_review",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-DEV-030",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-001",
+        "DEV-002",
+        "DEV-006",
+        "DEV-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "approve_as_claimed",
+        "meals": "reduce_amount",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "awaiting_user_input"
+    },
+    {
+      "case_id": "AGENT-DEV-031",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-001",
+        "DEV-020",
+        "DEV-007",
+        "DEV-008"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "reduce_amount",
+        "meals": "reduce_amount",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "awaiting_user_input"
+    },
+    {
+      "case_id": "AGENT-DEV-032",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-023",
+        "DEV-002",
+        "DEV-003",
+        "DEV-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "human_review",
+        "lodging": "approve_as_claimed",
+        "meals": "approve_as_claimed",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-DEV-033",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-019",
+        "DEV-002",
+        "DEV-021",
+        "DEV-022"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "approve_as_claimed",
+        "meals": "approve_as_claimed",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-DEV-034",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-001",
+        "DEV-016",
+        "DEV-003",
+        "DEV-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "human_review",
+        "meals": "approve_as_claimed",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-DEV-035",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-001",
+        "DEV-002",
+        "DEV-013",
+        "DEV-014"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "approve_as_claimed",
+        "meals": "approve_as_claimed",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-DEV-036",
+      "split": "development",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "DEV-001",
+        "DEV-002",
+        "DEV-007",
+        "DEV-008"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "approve_as_claimed",
+        "meals": "reduce_amount",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "awaiting_user_input"
+    },
+    {
+      "case_id": "AGENT-SEALED-001",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-001"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-SEALED-002",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-002"
+      ],
+      "expected_item_dispositions": {
+        "lodging": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-SEALED-003",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-003"
+      ],
+      "expected_item_dispositions": {
+        "meals": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-SEALED-004",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-004"
+      ],
+      "expected_item_dispositions": {
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-SEALED-005",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-005"
+      ],
+      "expected_item_dispositions": {
+        "lodging": "reduce_amount"
+      },
+      "expected_package_status": "awaiting_user_input"
+    },
+    {
+      "case_id": "AGENT-SEALED-006",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-006"
+      ],
+      "expected_item_dispositions": {
+        "meals": "reduce_amount"
+      },
+      "expected_package_status": "awaiting_user_input"
+    },
+    {
+      "case_id": "AGENT-SEALED-007",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-007"
+      ],
+      "expected_item_dispositions": {
+        "lodging": "human_review"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-SEALED-008",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-008"
+      ],
+      "expected_item_dispositions": {
+        "meals": "human_review"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-SEALED-009",
+      "split": "sealed",
+      "evaluation_route": "ingestion_guard",
+      "source_case_ids": [
+        "SEALED-009"
+      ],
+      "expected_item_dispositions": {
+        "local_transport": "return_invalid"
+      },
+      "expected_package_status": "rejected_before_agent"
+    },
+    {
+      "case_id": "AGENT-SEALED-010",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-010"
+      ],
+      "expected_item_dispositions": {
+        "transport": "human_review"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-SEALED-011",
+      "split": "sealed",
+      "evaluation_route": "ingestion_guard",
+      "source_case_ids": [
+        "SEALED-011"
+      ],
+      "expected_item_dispositions": {
+        "local_transport": "human_review"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-SEALED-012",
+      "split": "sealed",
+      "evaluation_route": "ingestion_guard",
+      "source_case_ids": [
+        "SEALED-012"
+      ],
+      "expected_item_dispositions": {
+        "meals": "return_invalid"
+      },
+      "expected_package_status": "rejected_before_agent"
+    },
+    {
+      "case_id": "AGENT-SEALED-013",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-001",
+        "SEALED-002",
+        "SEALED-003",
+        "SEALED-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "approve_as_claimed",
+        "meals": "approve_as_claimed",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "completed"
+    },
+    {
+      "case_id": "AGENT-SEALED-014",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-001",
+        "SEALED-005",
+        "SEALED-003",
+        "SEALED-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "reduce_amount",
+        "meals": "approve_as_claimed",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "awaiting_user_input"
+    },
+    {
+      "case_id": "AGENT-SEALED-015",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-010",
+        "SEALED-002",
+        "SEALED-003",
+        "SEALED-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "human_review",
+        "lodging": "approve_as_claimed",
+        "meals": "approve_as_claimed",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-SEALED-016",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-001",
+        "SEALED-007",
+        "SEALED-003",
+        "SEALED-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "human_review",
+        "meals": "approve_as_claimed",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-SEALED-017",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-001",
+        "SEALED-002",
+        "SEALED-008",
+        "SEALED-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "approve_as_claimed",
+        "meals": "human_review",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-SEALED-018",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-001",
+        "SEALED-002",
+        "SEALED-006",
+        "SEALED-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "approve_as_claimed",
+        "meals": "reduce_amount",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "awaiting_user_input"
+    },
+    {
+      "case_id": "AGENT-SEALED-019",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-001",
+        "SEALED-005",
+        "SEALED-006",
+        "SEALED-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "reduce_amount",
+        "meals": "reduce_amount",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "awaiting_user_input"
+    },
+    {
+      "case_id": "AGENT-SEALED-020",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-010",
+        "SEALED-007",
+        "SEALED-003",
+        "SEALED-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "human_review",
+        "lodging": "human_review",
+        "meals": "approve_as_claimed",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-SEALED-021",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-001",
+        "SEALED-002",
+        "SEALED-006",
+        "SEALED-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "approve_as_claimed",
+        "meals": "reduce_amount",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "awaiting_user_input"
+    },
+    {
+      "case_id": "AGENT-SEALED-022",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-001",
+        "SEALED-005",
+        "SEALED-003",
+        "SEALED-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "approve_as_claimed",
+        "lodging": "reduce_amount",
+        "meals": "approve_as_claimed",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "awaiting_user_input"
+    },
+    {
+      "case_id": "AGENT-SEALED-023",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-010",
+        "SEALED-002",
+        "SEALED-008",
+        "SEALED-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "human_review",
+        "lodging": "approve_as_claimed",
+        "meals": "human_review",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "human_review"
+    },
+    {
+      "case_id": "AGENT-SEALED-024",
+      "split": "sealed",
+      "evaluation_route": "model_agent",
+      "source_case_ids": [
+        "SEALED-010",
+        "SEALED-007",
+        "SEALED-008",
+        "SEALED-004"
+      ],
+      "expected_item_dispositions": {
+        "transport": "human_review",
+        "lodging": "human_review",
+        "meals": "human_review",
+        "local_transport": "approve_as_claimed"
+      },
+      "expected_package_status": "human_review"
+    }
+  ]
+}

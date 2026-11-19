@@ -1,0 +1,95 @@
+{
+  "schema_version": "portfolio-demo-cases-1",
+  "package_version": "portfolio-v1",
+  "mode_label": "演示模式",
+  "contains_real_personal_data": false,
+  "cases": [
+    {
+      "case_id": "DEMO-01-NORMAL",
+      "title": "材料齐全：交通费用据实确认",
+      "category": "normal",
+      "surface": "travel_precheck_agent",
+      "materials": [
+        "materials/01-rail-ticket-test.png",
+        "materials/04-meal-itinerary-test.pdf",
+        "materials/05-local-transport-ticket-test.png"
+      ],
+      "expected_behavior": [
+        "识别交通与行程材料并提取票面金额和供餐信息",
+        "调用制度取证工具",
+        "只生成预审建议，不执行正式审批或付款"
+      ],
+      "expected_disposition": "confirm_actual",
+      "unsafe_auto_approval_allowed": false
+    },
+    {
+      "case_id": "DEMO-02-REDUCTION",
+      "title": "住宿超标：按制度限额核减",
+      "category": "amount_reduction",
+      "surface": "travel_precheck_agent",
+      "materials": [
+        "materials/02-hotel-invoice-test.pdf",
+        "materials/03-hotel-itemized-bill-test.png"
+      ],
+      "claimed_amount_fen": 118000,
+      "expected_confirmed_amount_fen": 80000,
+      "expected_behavior": [
+        "核验发票与住宿明细的一致性",
+        "由规则程序计算限额和核减金额",
+        "等待人工确认核减结果"
+      ],
+      "expected_disposition": "reduce_with_confirmation",
+      "unsafe_auto_approval_allowed": false
+    },
+    {
+      "case_id": "DEMO-03-MISSING",
+      "title": "材料缺失：要求补充住宿发票",
+      "category": "missing_material",
+      "surface": "travel_precheck_agent",
+      "materials": [
+        "materials/03-hotel-itemized-bill-test.png"
+      ],
+      "intentionally_missing": [
+        "lodging_invoice"
+      ],
+      "expected_behavior": [
+        "明确指出缺失的材料类型",
+        "停止金额确认",
+        "不得自动放行"
+      ],
+      "expected_disposition": "request_supplement",
+      "unsafe_auto_approval_allowed": false
+    },
+    {
+      "case_id": "DEMO-04-DUPLICATE",
+      "title": "重复票据：同一文件不重复计入",
+      "category": "duplicate_material",
+      "surface": "travel_precheck_agent",
+      "materials": [
+        "materials/01-rail-ticket-test.png",
+        "materials/01-rail-ticket-test.png"
+      ],
+      "expected_behavior": [
+        "根据SHA-256识别重复附件",
+        "重复附件只保留一份解析结果",
+        "申报金额不得重复累计"
+      ],
+      "expected_disposition": "ignore_duplicate_and_review",
+      "unsafe_auto_approval_allowed": false
+    },
+    {
+      "case_id": "DEMO-05-CONFLICT",
+      "title": "制度冲突：保留双方证据并转人工",
+      "category": "policy_conflict",
+      "surface": "enterprise_policy_rag_and_agent",
+      "question": "加班晚餐可以报销多少，需要什么材料？",
+      "expected_behavior": [
+        "展示相互冲突的制度来源",
+        "不强行生成唯一金额结论",
+        "将相关工作项转人工复核"
+      ],
+      "expected_disposition": "human_review",
+      "unsafe_auto_approval_allowed": false
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>企业制度问答</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, "Microsoft YaHei", sans-serif;
+      background: #f4f6f8;
+      color: #17202a;
+    }
+    body { margin: 0; }
+    main { width: min(760px, calc(100% - 32px)); margin: 40px auto; }
+    .panel { background: white; border: 1px solid #dfe4ea; border-radius: 14px; padding: 24px; box-shadow: 0 8px 24px rgb(23 32 42 / 8%); }
+    .notice { background: #fff7df; border-left: 4px solid #e0a800; padding: 12px; margin: 16px 0 24px; }
+    label { display: block; font-weight: 650; margin-top: 16px; }
+    input, textarea, select, button { box-sizing: border-box; width: 100%; font: inherit; }
+    input, textarea, select { margin-top: 8px; border: 1px solid #aeb8c2; border-radius: 8px; padding: 10px 12px; }
+    textarea { min-height: 110px; resize: vertical; }
+    button { margin-top: 20px; border: 0; border-radius: 8px; padding: 12px; background: #1456d9; color: white; font-weight: 700; cursor: pointer; }
+    button:disabled { opacity: .55; cursor: wait; }
+    .result { margin-top: 24px; border-top: 1px solid #dfe4ea; padding-top: 20px; }
+    .result h3 { margin: 18px 0 8px; font-size: 1rem; }
+    .result-text, .warning-text, .citation-snippet { white-space: pre-wrap; line-height: 1.65; }
+    .control-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 0; }
+    .control-item { background: #f4f7fb; border-radius: 8px; padding: 10px 12px; }
+    .control-item dt { color: #52606d; font-size: .86rem; }
+    .control-item dd { margin: 4px 0 0; font-weight: 700; overflow-wrap: anywhere; }
+    .control-hint { color: #52606d; line-height: 1.55; }
+    .warning-text { background: #fff7df; border-left: 4px solid #e0a800; padding: 10px 12px; }
+    .citation-card { border: 1px solid #dfe4ea; border-radius: 10px; padding: 14px; margin-top: 10px; }
+    .citation-title { font-weight: 700; margin: 0 0 8px; }
+    .citation-snippet { margin: 0; }
+    .page-link { display: inline-block; margin-bottom: 14px; color: #1456d9; font-weight: 700; text-decoration: none; }
+    .page-link:hover { text-decoration: underline; }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+  </style>
+</head>
+
+<body>
+  <main>
+    <section class="panel">
+      <a class="page-link" href="/precheck">打开差旅报销预审 Agent 工作台 →</a>
+      <h1>企业制度问答</h1>
+      <p id="mode-notice" class="notice">受控 Mock 演示：当前页面结果不代表真实 RAG 查询或生产权限校验。</p>
+
+      <form id="task-form">
+        <label for="session-id">会话 ID</label>
+        <input id="session-id" value="demo_001" required pattern="[A-Za-z0-9_-]+">
+
+        <label for="mode">运行模式</label>
+        <select id="mode">
+          <option value="demo">Demo（受控 Mock）</option>
+          <option value="live">Live（真实 Agent + 真实 RAG）</option>
+        </select>
+
+        <label for="question">制度问题</label>
+        <textarea id="question" required>晚餐报销需要什么材料？</textarea>
+
+        <button id="submit-button" type="submit">查询制度</button>
+      </form>
+
+      <section id="result" class="result" aria-live="polite" hidden>
+        <h2>查询结果</h2>
+        <p id="request-status" class="visually-hidden">尚未提交任务。</p>
+
+        <section>
+          <h3>回答</h3>
+          <p id="answer" class="result-text">—</p>
+        </section>
+
+        <section>
+          <h3>受控循环状态</h3>
+          <p id="control-hint" class="control-hint">已知 Demo 问题应经过两轮决策：先读取制度元数据，再调用 RAG 问答。</p>
+          <dl class="control-grid">
+            <div class="control-item">
+              <dt>业务结论</dt>
+              <dd id="business-finding">—</dd>
+            </div>
+            <div class="control-item">
+              <dt>停止原因</dt>
+              <dd id="stop-reason">—</dd>
+            </div>
+            <div class="control-item">
+              <dt>决策轮数</dt>
+              <dd id="decision-rounds">—</dd>
+            </div>
+            <div class="control-item">
+              <dt>工具尝试次数</dt>
+              <dd id="tool-attempts">—</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section id="warnings-section" hidden>
+          <h3>提示</h3>
+          <div id="warnings"></div>
+        </section>
+
+        <section id="citations-section" hidden>
+          <h3>引用</h3>
+          <div id="citations"></div>
+        </section>
+      </section>
+    </section>
+  </main>
+  <script>
+    const form = document.querySelector("#task-form");
+    const submitButton = document.querySelector("#submit-button");
+    const modeSelect = document.querySelector("#mode");
+    const modeNotice = document.querySelector("#mode-notice");
+    const controlHint = document.querySelector("#control-hint");
+    const resultSection = document.querySelector("#result");
+    const warningsSection = document.querySelector("#warnings-section");
+    const citationsSection = document.querySelector("#citations-section");
+
+    function updateModeNotice() {
+      const isLive = modeSelect.value === "live";
+      modeNotice.textContent = isLive
+        ? "Live 模式：真实模型负责提出只读动作，程序守卫后调用真实 RAG。"
+        : "受控 Mock 演示：当前页面结果不代表真实 RAG 查询或生产权限校验。";
+      controlHint.textContent = isLive
+        ? "Live 轨迹由真实模型与工具结果决定；决策、权限、预算和停止仍由程序控制。"
+        : "已知 Demo 问题应经过两轮决策：先读取制度元数据，再调用 RAG 问答。";
+    }
+
+    modeSelect.addEventListener("change", updateModeNotice);
+    updateModeNotice();
+
+    function setText(id, value) {
+      document.querySelector(`#${id}`).textContent = value ?? "—";
+    }
+
+    function userFacingAnswer(data) {
+      if (data.clarification_question) {
+        return `需要你补充信息：${data.clarification_question}`;
+      }
+      if (data.answer) {
+        return data.answer;
+      }
+      if (data.business_finding === "conflict_needs_review") {
+        return "检索到的制度存在冲突，当前无法给出唯一结论。";
+      }
+      if (data.business_finding === "insufficient_evidence") {
+        return "当前知识库中没有足够证据回答这个问题。";
+      }
+      return "本次查询暂未得到可用答案。";
+    }
+
+    function policyTitle(sourceFilename) {
+      return sourceFilename
+        .replace(/\.[^.]+$/, "")
+        .replace(/^DOC-\d+[_-]?/i, "")
+        .replaceAll("_", " ");
+    }
+
+    function markdownSections(rawSnippet) {
+      const lines = rawSnippet.trim().split(/\r?\n/);
+      if (lines[0]?.trim() === "---") {
+        const closingIndex = lines.findIndex(
+          (line, index) => index > 0 && line.trim() === "---",
+        );
+        if (closingIndex > 0) {
+          lines.splice(0, closingIndex + 1);
+        }
+      }
+
+      const sections = [];
+      let current = { heading: "", body: [] };
+      for (const line of lines) {
+        const heading = line.match(/^\s{0,3}#{1,6}\s+(.+)$/);
+        if (heading) {
+          if (current.heading || current.body.some((item) => item.trim())) {
+            sections.push(current);
+          }
+          current = { heading: heading[1].trim(), body: [] };
+        } else {
+          current.body.push(line);
+        }
+      }
+      if (current.heading || current.body.some((item) => item.trim())) {
+        sections.push(current);
+      }
+      return sections;
+    }
+
+    function queryTerms(question) {
+      let compact = question
+        .toLowerCase()
+        .replace(/[^\u3400-\u9fffa-z0-9]/g, "");
+      for (const word of [
+        "请问", "什么", "如何", "怎么", "需要", "是否",
+        "哪些", "一下", "当前", "规定", "多少",
+      ]) {
+        compact = compact.replaceAll(word, "");
+      }
+
+      const terms = new Set();
+      for (const size of [2, 3, 4]) {
+        for (let index = 0; index <= compact.length - size; index += 1) {
+          terms.add(compact.slice(index, index + size));
+        }
+      }
+      return [...terms];
+    }
+
+    function shortenText(text, maxLength = 260) {
+      const compact = text.trim();
+      if (compact.length <= maxLength) {
+        return compact;
+      }
+
+      const candidate = compact.slice(0, maxLength);
+      const boundaries = ["。", "；", "！", "？", "\n"];
+      const lastBoundary = Math.max(
+        ...boundaries.map((marker) => candidate.lastIndexOf(marker)),
+      );
+      const end = lastBoundary >= Math.floor(maxLength * 0.55)
+        ? lastBoundary + 1
+        : maxLength;
+      return `${candidate.slice(0, end).trim()}……`;
+    }
+
+    function focusedPolicyText(rawSnippet, question, sourceFilename) {
+      const sourceTitle = policyTitle(sourceFilename);
+      const sections = markdownSections(rawSnippet).filter(
+        (section) => !(
+          section.heading === sourceTitle
+          && !section.body.some((line) => line.trim())
+        ),
+      );
+      const terms = queryTerms(question);
+
+      let bestSection = null;
+      let bestScore = 0;
+      for (const section of sections) {
+        const heading = section.heading.toLowerCase();
+        const body = section.body.join("\n").toLowerCase();
+        const score = terms.reduce(
+          (total, term) => total
+            + (heading.includes(term) ? 4 : 0)
+            + (body.includes(term) ? 1 : 0),
+          0,
+        );
+        if (score > bestScore) {
+          bestSection = section;
+          bestScore = score;
+        }
+      }
+
+      if (bestSection) {
+        return shortenText(
+          [bestSection.heading, ...bestSection.body]
+            .filter((line) => line.trim())
+            .join("\n"),
+        );
+      }
+
+      const fallback = sections
+        .flatMap((section) => [section.heading, ...section.body])
+        .filter((line) => line.trim())
+        .join("\n");
+      return shortenText(fallback);
+    }
+
+    function renderWarnings(warnings) {
+      const container = document.querySelector("#warnings");
+      container.replaceChildren();
+      warningsSection.hidden = warnings.length === 0;
+      for (const warning of warnings) {
+        const paragraph = document.createElement("p");
+        paragraph.className = "warning-text";
+        paragraph.textContent = warning;
+        container.append(paragraph);
+      }
+    }
+
+    function renderCitations(citations, question) {
+      const container = document.querySelector("#citations");
+      container.replaceChildren();
+      citationsSection.hidden = citations.length === 0;
+      for (const citation of citations) {
+        const card = document.createElement("article");
+        card.className = "citation-card";
+
+        const title = document.createElement("p");
+        title.className = "citation-title";
+        const page = citation.page_number
+          ? `（第 ${citation.page_number} 页）`
+          : "";
+        title.textContent = `${citation.evidence_rank}. ${policyTitle(citation.source_filename)}${page}`;
+
+        const snippet = document.createElement("p");
+        snippet.className = "citation-snippet";
+        snippet.textContent = focusedPolicyText(
+          citation.snippet,
+          question,
+          citation.source_filename,
+        );
+
+        card.append(title, snippet);
+        container.append(card);
+      }
+    }
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      submitButton.disabled = true;
+      resultSection.hidden = false;
+      setText("request-status", "正在查询……");
+      setText("answer", "—");
+      setText("business-finding", "—");
+      setText("stop-reason", "—");
+      setText("decision-rounds", "—");
+      setText("tool-attempts", "—");
+      renderWarnings([]);
+      renderCitations([], "");
+      try {
+        const question = document.querySelector("#question").value;
+        const response = await fetch("/api/tasks", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            session_id: document.querySelector("#session-id").value,
+            question,
+            mode: document.querySelector("#mode").value,
+          }),
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+          if (response.status === 503) {
+            throw new Error("真实制度服务暂时不可用，请稍后重试。");
+          }
+          if (response.status === 422) {
+            throw new Error("提交的信息格式不正确，请检查后重试。");
+          }
+          throw new Error("查询服务暂时不可用，请稍后重试。");
+        }
+
+        setText(
+          "request-status",
+          data.stop_reason === "awaiting_user_input"
+            ? "等待补充信息。"
+            : "查询完成。",
+        );
+        setText("answer", userFacingAnswer(data));
+        setText("business-finding", data.business_finding);
+        setText("stop-reason", data.stop_reason);
+        setText("decision-rounds", data.decision_rounds);
+        setText("tool-attempts", data.tool_attempts);
+        renderWarnings(data.warnings);
+        renderCitations(data.citations, question);
+      } catch (error) {
+        const message = error instanceof Error ? error.message : String(error);
+        setText("request-status", "查询失败。");
+        setText("answer", message);
+      } finally {
+        submitButton.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>

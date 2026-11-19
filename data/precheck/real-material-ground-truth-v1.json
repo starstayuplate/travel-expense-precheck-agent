@@ -1,0 +1,33 @@
+{
+  "dataset_version": "precheck-real-material-ground-truth-v1",
+  "frozen_at": "2026-10-27",
+  "privacy": "原文件仅在本地解析；评测报告不保存OCR全文、发票号码、税号、姓名或地址。",
+  "split_note": "按原文件分组；同一文件及其渲染、模糊变体只能属于同一分组。封存分组为本项目当前时点的追溯冻结，并非全部从未用于历史调试。",
+  "materials": [
+    {"material_id":"REAL-001","split":"development","filename":"1、加油费-200.pdf","expected_category":"out_of_scope","expected_amount_fen":18200},
+    {"material_id":"REAL-002","split":"development","filename":"1、绿植-3059.8元.pdf","expected_category":"out_of_scope","expected_amount_fen":305980},
+    {"material_id":"REAL-003","split":"development","filename":"1、皮划艇1800元.pdf","expected_category":"out_of_scope","expected_amount_fen":180000},
+    {"material_id":"REAL-004","split":"development","filename":"10、饮品2-111.6.pdf","expected_category":"out_of_scope","expected_amount_fen":11160},
+    {"material_id":"REAL-005","split":"sealed","filename":"16、饮品8-175.66.pdf","expected_category":"out_of_scope","expected_amount_fen":17566},
+    {"material_id":"REAL-006","split":"development","filename":"17、游戏奖品1-25.82.pdf","expected_category":"out_of_scope","expected_amount_fen":2582},
+    {"material_id":"REAL-007","split":"sealed","filename":"21、肯德基-178.1.pdf","expected_category":"meals","expected_amount_fen":17810},
+    {"material_id":"REAL-008","split":"sealed","filename":"23、盒马-166.9.pdf","expected_category":"out_of_scope","expected_amount_fen":16690},
+    {"material_id":"REAL-009","split":"development","filename":"3、出租车发票-81.38元.pdf","expected_category":"transport","expected_amount_fen":8138,"requires_subtype_confirmation":true},
+    {"material_id":"REAL-010","split":"sealed","filename":"3、大巴5100元.pdf","expected_category":"transport","expected_amount_fen":510000,"requires_subtype_confirmation":true},
+    {"material_id":"REAL-011","split":"development","filename":"3、油费-200 (2).pdf","expected_category":"out_of_scope","expected_amount_fen":20000},
+    {"material_id":"REAL-012","split":"development","filename":"4、洗澡间240元.pdf","expected_category":"out_of_scope","expected_amount_fen":24000},
+    {"material_id":"REAL-013","split":"sealed","filename":"5、酒店5092元.pdf","expected_category":"lodging","expected_amount_fen":509200},
+    {"material_id":"REAL-014","split":"development","filename":"5、咖啡-实报170.94(1).pdf","expected_category":"meals","expected_amount_fen":17094},
+    {"material_id":"REAL-015","split":"development","filename":"6、茶盘-137.8(1).pdf","expected_category":"out_of_scope","expected_amount_fen":13780},
+    {"material_id":"REAL-016","split":"development","filename":"7、横幅2-110.pdf","expected_category":"out_of_scope","expected_amount_fen":11000},
+    {"material_id":"REAL-017","split":"development","filename":"7、水桶-42.19.pdf","expected_category":"out_of_scope","expected_amount_fen":4219},
+    {"material_id":"REAL-018","split":"development","filename":"8、洁柔抽纸-74.82(1).pdf","expected_category":"out_of_scope","expected_amount_fen":7482},
+    {"material_id":"REAL-019","split":"development","filename":"餐费-51(1).pdf","expected_category":"meals","expected_amount_fen":5100},
+    {"material_id":"REAL-020","split":"sealed","filename":"餐费-56.48(1).pdf","expected_category":"meals","expected_amount_fen":5648},
+    {"material_id":"REAL-021","split":"sealed","filename":"餐费-609(1).pdf","expected_category":"meals","expected_amount_fen":60900},
+    {"material_id":"REAL-022","split":"sealed","filename":"滴滴电子发票-44.8(1).pdf","expected_category":"transport","expected_amount_fen":4480,"expected_transport_subtype":"local_transport"},
+    {"material_id":"REAL-023","split":"sealed","filename":"滴滴电子发票-78.9(1).pdf","expected_category":"transport","expected_amount_fen":7890,"expected_transport_subtype":"local_transport"},
+    {"material_id":"REAL-024","split":"sealed","filename":"购物-208.9元(1).pdf","expected_category":"out_of_scope","expected_amount_fen":20890},
+    {"material_id":"REAL-025","split":"development","filename":"山姆-实报102(1).pdf","expected_category":"out_of_scope","expected_amount_fen":18180}
+  ]
+}
